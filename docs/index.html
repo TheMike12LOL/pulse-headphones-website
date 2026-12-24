@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>PULSE — Hear Everything</title>
+  <meta name="description" content="PULSE over-ear headphones. Scroll to pull them apart, pick a colour, and build yours." />
+  <meta name="theme-color" content="#ff5a1f" />
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="PULSE — Hear Everything" />
+  <meta property="og:description" content="Over-ear headphones, pulled apart in 3D. Pick a colour. Build yours." />
+  <meta property="og:image" content="./og.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preload" href="./fonts/anton.woff2" as="font" type="font/woff2" crossorigin />
+  <script type="module" crossorigin src="./assets/index-DS1_mBdT.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DDK4_8zg.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div id="bg" aria-hidden="true"></div>
+  <canvas id="webgl" role="img" aria-label="3D model of PULSE over-ear headphones that rotates and separates into layers as you scroll"></canvas>
+
+  <div id="poster" aria-hidden="true">
+    <svg viewBox="0 0 400 400" role="presentation">
+      <path d="M70 300V210a130 130 0 0 1 260 0v90" fill="none" stroke="var(--poster-band,#1b1b1f)" stroke-width="26" stroke-linecap="round"/>
+      <rect x="38" y="268" width="72" height="112" rx="34" fill="var(--poster-cup,#1b1b1f)"/>
+      <rect x="290" y="268" width="72" height="112" rx="34" fill="var(--poster-cup,#1b1b1f)"/>
+      <ellipse cx="74" cy="324" rx="17" ry="38" fill="#0c0c0e"/>
+      <ellipse cx="326" cy="324" rx="17" ry="38" fill="#0c0c0e"/>
+      <circle cx="74" cy="324" r="7" fill="#ff5a1f"/>
+      <circle cx="326" cy="324" r="7" fill="#ff5a1f"/>
+    </svg>
+  </div>
+
+  <header class="topbar">
+    <a class="wordmark" href="#top" translate="no">PULSE<sup>®</sup></a>
+    <nav aria-label="Sections">
+      <a href="#colour">Colour</a>
+      <a href="#specs">Specs</a>
+      <a class="nav-cta" href="#order">Order</a>
+    </nav>
+  </header>
+  <p class="side-type" aria-hidden="true">PULSE — PULSE — PULSE</p>
+
+  <main id="main">
+    <section class="chapter hero" id="top" data-bg="#ff5a1f" data-ink="#1a0e06">
+      <div class="hero-copy">
+        <p class="kicker">Over-ear · Wireless · Yours</p>
+        <h1><span class="scramble" data-text="HEAR">HEAR</span><br /><span class="scramble" data-text="EVERYTHING.">EVERYTHING.</span></h1>
+        <p class="lede">One pair of headphones. Scroll and pull them apart.</p>
+        <a class="btn btn-dark magnetic" href="#colour"><span>Build yours</span></a>
+      </div>
+      <p class="scroll-hint" aria-hidden="true">Scroll ↓</p>
+    </section>
+
+    <section class="chapter" id="colour" data-bg="#14161c" data-ink="#f2ede4">
+      <div class="panel">
+        <p class="kicker">01 — Colour</p>
+        <h2>Pick a<br />colour.</h2>
+        <p class="lede">The pair on screen changes with you. No renders, no waiting.</p>
+        <fieldset class="swatches">
+          <legend>Headphone colour</legend>
+          <label class="swatch"><input type="radio" name="colour" value="ember" checked /><span class="dot" style="--c:#232329"></span>Ember Black</label>
+          <label class="swatch"><input type="radio" name="colour" value="signal" /><span class="dot" style="--c:#ff5a1f"></span>Signal Orange</label>
+          <label class="swatch"><input type="radio" name="colour" value="bone" /><span class="dot" style="--c:#e8e0d0"></span>Bone</label>
+          <label class="swatch"><input type="radio" name="colour" value="cobalt" /><span class="dot" style="--c:#2743c7"></span>Cobalt</label>
+        </fieldset>
+        <p class="chosen" aria-live="polite">Now showing: <strong id="chosenColour">Ember Black</strong></p>
+      </div>
+    </section>
+
+    <section class="chapter manifesto" data-bg="#f2ede4" data-ink="#191410">
+      <p class="kicker">02 — Why</p>
+      <p class="manifesto-text" id="manifestoText">Music is not background. It is the room you walk into, the street you cross, the last train home. PULSE keeps the world out and the song in, exactly as it was mixed.</p>
+    </section>
+
+    <section class="chapter specs" id="specs" data-bg="#2743c7" data-ink="#f4f1ea">
+      <div class="specs-head">
+        <p class="kicker">03 — Specs</p>
+        <h2>Inside<br />the cup.</h2>
+      </div>
+      <div class="stack">
+        <article class="card" style="--i:0"><span class="card-num">40&nbsp;mm</span><h3>Drivers</h3><p>Bio-cellulose drivers, tuned flat where it counts and warm where it matters.</p></article>
+        <article class="card" style="--i:1"><span class="card-num">60&nbsp;h</span><h3>Battery</h3><p>A week of commutes on one charge. Ten minutes plugged in buys five hours.</p></article>
+        <article class="card" style="--i:2"><span class="card-num">248&nbsp;g</span><h3>Weight</h3><p>Aluminium yokes, memory-foam cushions, nothing you feel after hour three.</p></article>
+        <article class="card" style="--i:3"><span class="card-num">BT&nbsp;5.4</span><h3>Connection</h3><p>Two devices at once. Laptop to phone without touching a setting.</p></article>
+      </div>
+    </section>
+
+    <section class="chapter order" id="order" data-bg="#ff5a1f" data-ink="#1a0e06">
+      <div class="panel order-panel">
+        <p class="kicker">04 — Order</p>
+        <h2>Yours.</h2>
+        <dl class="order-lines">
+          <div><dt>Model</dt><dd translate="no">PULSE Over-Ear</dd></div>
+          <div><dt>Colour</dt><dd id="orderColour">Ember Black</dd></div>
+          <div><dt>Price</dt><dd id="unitPrice">€349</dd></div>
+        </dl>
+        <div class="qty-row">
+          <span id="qtyLabel">Quantity</span>
+          <div class="qty" role="group" aria-labelledby="qtyLabel">
+            <button type="button" id="qtyMinus" aria-label="Decrease quantity">−</button>
+            <output id="qtyOut" aria-live="polite">1</output>
+            <button type="button" id="qtyPlus" aria-label="Increase quantity">+</button>
+          </div>
+        </div>
+        <p class="total">Total <strong id="totalPrice">€349</strong></p>
+        <button type="button" class="btn btn-dark magnetic" id="orderBtn"><span>Order PULSE</span></button>
+        <p class="order-note" id="orderNote" aria-live="polite"></p>
+        <div class="stamp" id="stamp" hidden>ORDERED<br /><span id="stampNo">#000</span></div>
+      </div>
+      <footer>
+        <p translate="no">PULSE®</p>
+        <p>Designed loud. Worn quiet.</p>
+      </footer>
+    </section>
+  </main>
+</body>
+</html>
